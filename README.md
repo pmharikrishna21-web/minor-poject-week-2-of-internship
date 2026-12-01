@@ -1,0 +1,1 @@
+# minor-poject-week-2-of-internship
